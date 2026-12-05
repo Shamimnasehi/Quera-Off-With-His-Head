@@ -1,4 +1,4 @@
-# Quera – Off With His Head! (Bonus) (گردنش را بزنید! – امتیازی)
+# Quera – Off With His Head! (گردنش را بزنید!)
 
 [English](#english) | [فارسی](#فارسی)
 
